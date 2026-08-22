@@ -17,6 +17,9 @@ Approach
 - Analysis: Built PivotTables to summarize revenue and quantity by Region, Month, and Item.
 - Dashboard: Combined KPI cards, column/bar charts, and an area chart into a single dashboard view, with slicers for Date, Region, and Item so the whole view updates interactively.
 
+![Sales Dashboard Screenshot](images/pivot_tables.png)
+
+
 Business Questions Answered
 
 1. Which regions generate the most revenue, and where is growth potential?
